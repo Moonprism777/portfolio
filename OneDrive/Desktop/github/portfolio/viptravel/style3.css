@@ -1,0 +1,136 @@
+@charset "utf-8";
+/* CSS Document */
+
+#bg {
+        position:fixed;
+        top:-50%;
+        left:-50%;
+        width:200%;
+        height:200%;
+		z-index: -100
+		
+}
+.Example_E tr td table tr td table tr .graytext2 .thumbnail b {
+	line-height: 18px;
+}
+
+.calibri-text {
+	font-family: Calibri, Candara, Segoe, "Segoe UI", Optima, Arial, sans-serif;
+	font-size: 18px;
+	color: #FFF;
+}
+.calibri-text2 {
+	font-family: Calibri, Candara, Segoe, "Segoe UI", Optima, Arial, sans-serif;
+	font-size: 12px;
+	color: #FFF;
+}
+
+
+#MenuBar1 .MenuBarSubmenuVisible a { 
+background-image:none;
+background-color: #b45801; 
+ 	text-align: left;
+} 
+
+#MenuBar1 .MenuBarSubmenuVisible a:hover { 
+background-image:none;
+background-color: #ad3501; 
+ 	text-align: left;
+}
+
+#bg img {
+        position:absolute;
+        top:0;
+        left:0;
+        right:0;
+        bottom:0;
+        margin:auto;
+        min-width:50%;
+        min-height:50%;
+		z-index: -100
+}
+
+.page-wrap { z-index: 2;  }		
+
+.graytext1 {
+	font-family: Verdana, Geneva, sans-serif;
+	font-size: 13px;
+	color: #000000;
+	line-height: 14px;
+}
+.redtext1 {
+	font-family: Verdana, Geneva, sans-serif;
+	font-size: 13px;
+	color: #FF0000;
+	line-height: 14px;
+}
+.graytext1b {
+	font-family: Verdana, Geneva, sans-serif;
+	font-size: 13px;
+	color: #000000;
+	line-height: 16px;
+}
+.graytext2 {
+	font-family: Verdana, Geneva, sans-serif;
+	font-size: 11px;
+	color: #000000;
+	line-height: 11px;
+}
+.whitetext {
+	font-family: Verdana, Geneva, sans-serif;
+	font-size: 11px;
+	color: #FFFFFF;
+	line-height: 16px;
+	padding: 5px;
+}
+.whitetext2 {
+	font-family: Verdana, Geneva, sans-serif;
+	font-size: 13px;
+	color: #FFFFFF;
+	line-height: 16px;
+	padding: 5px;
+}
+.redtext {
+	font-family: Verdana, Geneva, sans-serif;
+	font-size: 13px;
+	color: #000000;
+	line-height: 16px;
+	padding: 5px;
+}
+.graytext3 {
+	font-family: Verdana, Geneva, sans-serif;
+	font-size: 16px;
+	color: #000000;
+	line-height: 20px;
+}
+
+
+.set{border-bottom:1px solid #000}
+
+.Example_E {
+	position:relative;
+	 background: url("images/bg3.jpg") no-repeat;
+	z-index: 2; 
+-moz-box-shadow: 0 0 20px #888;
+-webkit-box-shadow: 0 0 20px #888;
+box-shadow: 0 0 20px #888;
+
+}
+a:link {
+	font-family: Verdana, Geneva, sans-serif;
+	font-size: 12px;
+	text-decoration: none;
+	color: #000;
+}
+a:visited {
+	font-family: Verdana, Geneva, sans-serif;
+	font-size: 12px;
+	text-decoration: none;
+	color: #000;
+}
+
+a:hover {
+	font-family: Verdana, Geneva, sans-serif;
+	text-decoration: underline;
+	color: #000;
+}

@@ -1,0 +1,45 @@
+////////////////////////////////////////////////////////
+////////// Mobile Card Cast: PHP Redirect Code /////////
+////////////////////////////////////////////////////////
+
+
+----------> NOTE: For PHP 6+ servers, please include the MCC_phone_detect_inc_PHP6.php file
+
+
+//////////////////////////// SIMPLE REDIRECT ////////////////////////////
+
+For a simple redirect, place the following code at the top of your website:
+
+<?php
+require_once('MCC_phone_detect_inc.php'); //remember to use the _PHP6 file if you're on a PHP6+ server
+detectMobile('http://mccid.com'); // REPLACE THIS WITH YOUR MOBILE URL
+?>
+
+Be sure to place the MCC_phone_detect_inc.php file in your root, or change the path above to the file location.
+
+
+
+
+////////////////////////// ADVANCED REDIRECT ////////////////////////////
+
+The advanced redirect will include a users ability to 'view full site' from their mobile site. 
+
+STEP 1: Add a "VIEW MOBILE SITE" link somewhere on your home page, and link it to the mobile site URL
+STEP 2: Contact MCC, and let us know you want a VIEW FULL SITE link on your mobile page: info@mobilecardcast.com
+STEP 3: Apply the following code to your Web site:
+
+<?php
+require_once('MCC_phone_detect_inc.php');
+session_start();
+	if($_GET['mode'] == "full" || $_SESSION['mode'] == "full") {
+	//dont redirect, and store a session var to prevent redirects
+	//until user wants to return to mobile site
+		$_SESSION['mode'] = "full";
+	} else {
+	//redirect
+		detectMobile('http://mccid.com'); // REPLACE THIS WITH YOUR MOBILE URL
+	}
+?>
+
+
+----------> NOTE: For PHP 6+ servers, please include the MCC_phone_detect_inc_PHP6.php file

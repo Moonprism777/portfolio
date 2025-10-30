@@ -1,0 +1,724 @@
+body {
+	margin: 0;
+	padding: 0;
+	-webkit-font-smoothing: antialiased;
+	background-color: #9A9A9A;
+	background-image: url(../images/bg.png);
+	
+}
+#wrapper {
+	width: 1020px;
+	padding: 0px;
+	margin-top: 0px;
+	margin-right: auto;
+	margin-bottom: 0px;
+	margin-left: auto;
+	
+	}
+
+
+#header-wrap {
+	position: fixed;
+	top: 0;
+	left: 0;
+	width: 100%;
+	z-index: 2000;
+}
+
+#header-container {
+	height: 81px;
+}
+
+#header {
+	font-family: QuicksandBook;
+	width: 1020px;
+	height: 81px;
+	position: relative;
+	background-color: #1a1a1a;
+	margin-right: auto;
+	margin-left: auto;
+}
+#header-wrap #header-container #header a {
+	color: #FFF;
+	text-decoration: none;
+}
+
+#header-wrap #header-container #header p {
+	float: left;
+	padding: 0px;
+	margin-top: 32px;
+	margin-right: 0px;
+	margin-bottom: 0px;
+	margin-left: 40px;
+	color: #FFF;
+	font-size: 17px;
+}
+#header-wrap #header-container #header a img {
+	float: left;
+}
+#header-wrap #header-container #header ul {
+	float: right;
+	list-style-type: none;
+	display: inline;
+	margin-top: 30px;
+	margin-right: 25px;
+}
+#header-wrap #header-container #header ul li {
+	display: inline;
+	float: right;
+	width: 160px;
+	margin-right: auto;
+	margin-left: auto;
+}
+#header-wrap #header-container #header ul li a {
+	text-decoration: none;
+	color: #FFF;
+	font-size: 18px;
+	margin-right: auto;
+	margin-left: auto;
+}
+
+#header-wrap #header-container #header ul li a img {
+	margin-right: 10px;
+	margin-top: -10px;
+	padding-right: 0px;
+}
+.tealFont {
+	color: #00a89c;
+}
+
+
+#title {
+	background-color: #FFF;
+	padding-top: 150px;
+	padding-bottom: 80px;
+}
+#title h1 {
+	font-family: QuicksandBook;
+	font-size: 54px;
+	font-weight: 400;
+	text-align: right;
+	margin-right: 40px;
+}
+#wrapper #title h2 {
+	font-family: QuicksandBook;
+	font-weight: normal;
+	font-size: 28px;
+	margin-left: 50px;
+	margin-top: 40px;
+}
+#title h2 a {
+	color: #00a89c;
+	text-decoration: none;
+}
+#recent {
+	background-color: #1a1a1a;
+	position: relative;
+	height: auto;
+	margin-bottom: 0px;
+	padding-left: 40px;
+	padding-bottom: 40px;
+	clear: both;
+	float: left;
+}
+
+#recent h4 {
+	font-family: QuicksandBook;
+	background-color: #00a89c;
+	width: 180px;
+	font-weight: normal;
+	color: #FFF;
+	font-size: 18px;
+	position: absolute;
+	top: -15px;
+	padding-top: 10px;
+	padding-right: 20px;
+	padding-bottom: 5px;
+	padding-left: 20px;
+	left: 0px;
+}
+
+
+
+
+#recent ul {
+	list-style-type: none;
+	display: inline;
+	width: 100%;
+	float: left;
+	margin-top: 65px;
+	margin-right: 32px;
+	margin-bottom: 20px;
+	margin-left: 24px;
+}
+.hide {
+	display: none;
+}
+#recent ul li {
+	width: 279px;
+	float: left;
+	margin: 9px;
+}
+#recent ul li img {
+	border: 1px solid #00a89c;
+	box-shadow: 4px 4px 12px;
+}
+#recent h5 {
+	font-family: QuicksandBook;
+	background-color: #00a89c;
+	float: right;
+	width: 340px;
+	padding-top: 10px;
+	padding-right: 20px;
+	padding-bottom: 5px;
+	padding-left: 25px;
+	font-weight: normal;
+	color: #FFF;
+	font-size: 18px;
+	margin-top: 30px;
+}
+#recent h5 a {
+	text-decoration: none;
+	color: #FFF;
+}
+#footer-top {
+	font-family: QuicksandBook;
+	background-color: #00a89c;
+	float: left;
+	width: 100%;
+	height: 400px;
+	color: #FFF;
+	padding-top: 20px;
+}
+#footer-bottom {
+	font-family: QuicksandBook;
+	color: #FFF;
+	background-color: #1a1a1a;
+	font-size: 12px;
+	line-height: 40px;
+	text-indent: 30px;
+	padding: 0px;
+	margin: 0px;
+}
+
+#footer-top #bio {
+	width: 520px;
+	float: left;
+	margin-top: 15px;
+	height: 10px;
+	margin-left: 22px;
+}
+#footer-top #bio img {
+	float: left;
+	margin-top: 30px;
+	margin-right: 40px;
+	margin-bottom: 100px;
+	margin-left: 20px;
+}
+#footer-top #bio p {
+	font-size: 16px;
+	line-height: 19px;
+	margin: 0px;
+}
+#footer-top #bio h3 {
+	font-weight: normal;
+	font-size: 30px;
+}
+
+#footer-top #bio h4 {
+	font-weight: normal;
+	font-size: 20px;
+	margin-top: 28px;
+	margin-right: 0px;
+	margin-bottom: 9px;
+	margin-left: 0px;
+	padding: 0px;
+}
+#footer-top #bio h5 {
+	font-weight: normal;
+	font-size: 18px;
+	line-height: 26px;
+}
+#footer-top #bio #bio-margin {
+	margin-left: 40px;
+}
+
+.boldtext {
+	font-family: 'QuicksandBold';
+}
+#contact   {
+	float: left;
+	width: 350px;
+	margin-top: 45px;
+	margin-left: 40px;
+}
+#contact h2  {
+	font-weight: normal;
+	font-size: 38px;
+	margin-top: 0px;
+	margin-right: 0px;
+	margin-bottom: 10px;
+	margin-left: 0px;
+}
+#contact form input  {
+	font-family: QuicksandBook;
+	height: 12px;
+	width: 220px;
+	color: #1a1a1a;
+	font-size: 17px;
+	margin-left: 17px;
+	padding-top: 8px;
+	padding-right: 5px;
+	padding-bottom: 8px;
+	padding-left: 5px;
+	line-height: 23px;
+}
+#contact form textarea  {
+	font-family: QuicksandBook;
+	height: 80px;
+	width: 221px;
+	color: #1a1a1a;
+	font-size: 17px;
+	padding-top: 8px;
+	padding-right: 5px;
+	padding-bottom: 10px;
+	padding-left: 5px;
+	line-height: 20px;
+	float: right;
+	margin-right: 20px;
+}
+#contact form #Submit   {
+	font-family: QuicksandBold;
+	background-color: #FFF;
+	color: #00A89C;
+	width: auto;
+	border-radius:25px;
+	-moz-border-radius:25px;
+	height: auto;
+	border: none;
+	padding-top: 5px;
+	padding-right: 10px;
+	padding-bottom: 5px;
+	padding-left: 10px;
+	text-decoration: none;
+	font-size: 18px;
+}
+#contact form #submit-margin  {
+	width: 120px;
+	display: block;
+	float: left;
+	margin-left: 75px;
+	margin-top: 20px;
+}
+#contact form #Submit:hover {
+		color: #1a1a1a;
+	}
+#contact p  {
+	margin-bottom: 15px;
+	position:relative;
+	vertical-align:top;
+	margin-top: 5px;
+	float: right;
+	margin-right: 20px;
+	line-height: 25px;
+}
+.contact-margin {
+	margin-top: 3px;
+}
+
+	
+#footer-top #divider {
+	float: left;
+	margin-top: 30px;
+	margin-right: 14px;
+	margin-left: 50px;
+}
+#projects  {
+	background-image: url(../images/projects-bg.png);
+	height: 735px;
+	width: 1020px;
+	margin-top: 0px;
+	margin-bottom: 0px;
+}
+#projects ul li .projectsTop a {
+	text-decoration: none;
+	color: #FFF;
+}
+
+
+#projects ul {
+	list-style-type: none;
+	display: inline;
+	width: 100%;
+	float: left;
+	margin-top: 20px;
+	margin-right: 32px;
+	margin-bottom: 20px;
+	margin-left: 38px;
+}
+
+
+#projects ul li {
+	width: 220px;
+	float: left;
+	margin-top: 25px;
+	margin-right: 9px;
+	margin-bottom: 15px;
+	margin-left: 9px;
+}
+.projectsTop {
+	font-family: QuicksandBook;
+	background-color: #00A89C;
+	color: #FFF;
+	text-decoration: none;
+	width: 200px;
+	display: block;
+	font-size: 20px;
+	padding-top: 5px;
+	padding-bottom: 3px;
+	padding-left: 5px;
+}
+
+#projects ul li img {
+	border: 1px solid #00a89c;
+	box-shadow: 4px 4px 12px;
+}
+#projects ul #projects-row2 {
+	display: block;
+	width: 800px;
+	margin-left: 238px;
+	margin-top: 15px;
+	margin-bottom: 15px;
+}
+#projects ul #projects-row3 {
+	width: 500px;
+	display: block;
+	margin-left: 476px;
+}
+#black-space {
+	background-color: #1A1A1A;
+	height: 3px;
+	width: 1020px;
+	margin-top: -5px;
+	margin-right: 0px;
+	margin-bottom: 0px;
+	margin-left: 0px;
+}
+
+
+
+#white-space {
+	background-color: #FFF;
+	width: 100%;
+	height: 130px;
+
+}
+
+
+#footer-top2 {
+	font-family: QuicksandBook;
+	background-color: #00a89c;
+	float: left;
+	width: 100%;
+	height: 400px;
+	color: #FFF;
+	padding-top: 20px;
+}
+
+
+#footer-top2 #bio {
+	width: 500px;
+	float: left;
+	margin-top: 45px;
+	height: 10px;
+	margin-left: 90px;
+}
+#footer-top2 #bio img {
+	float: left;
+	margin-top: 30px;
+	margin-right: 40px;
+	margin-bottom: 100px;
+	margin-left: 20px;
+}
+#footer-top2 #bio p {
+	font-size: 16px;
+	line-height: 19px;
+	margin: 0px;
+}
+#footer-top2 #bio h3 {
+	font-weight: normal;
+	font-size: 30px;
+}
+
+#footer-top2 #bio h4 {
+	font-weight: normal;
+	font-size: 20px;
+	margin-top: 28px;
+	margin-right: 0px;
+	margin-bottom: 9px;
+	margin-left: 0px;
+	padding: 0px;
+}
+#footer-top2 #bio h5 {
+	font-weight: normal;
+	font-size: 18px;
+	line-height: 26px;
+}
+#footer-top2 #bio #bio-margin {
+	margin-left: 40px;
+}
+	
+#footer-top2 #divider {
+	float: left;
+	margin-top: 30px;
+	margin-right: 18px;
+	margin-left: 0px;
+}
+#project-detail {
+	font-family: QuicksandBook;
+	background-color: #1A1A1A;
+	height: auto;
+	width: 1020px;
+	overflow: hidden;
+	padding-bottom: 50px;
+}
+#project-detail #project-detail-wrapper {
+	margin-left: 80px;
+}
+
+.project-detail-image {
+	float: left;
+	margin-top: 60px;
+	box-shadow: 4px 4px 20px #000000;
+}
+#project-detail #project-detail-text {
+	color: #FFF;
+	width: 330px;
+	float: left;
+	margin-top: 60px;
+	margin-left: 60px;
+}
+
+#project-detail #project-detail-text-horizontal {
+	color: #FFF;
+	width: 400px;
+	float: left;
+	margin-top: 50px;
+	margin-left: 0px;
+}
+#project-detail h2 {
+	font-size: 36px;
+	font-weight: normal;
+}
+#project-detail h3 {
+	font-weight: normal;
+	font-size: 20px;
+	line-height: 26px;
+}
+#project-detail p {
+	font-size: 17px;
+	line-height: 22px;
+}
+
+#project-detail h4 {
+font-family: QuicksandBook;
+	background-color: #00a89c;
+	height: auto;
+	width: 220px;
+	padding-top: 10px;
+	padding-right: 10px;
+	padding-bottom: 5px;
+	padding-left: 20px;
+	font-weight: normal;
+	color: #FFF;
+	font-size: 18px;
+	margin-top: 30px;
+	}
+	
+	
+	#project-detail hr {
+	color: #00A89C;
+	background-color: #00A89C;
+	height: 1px;
+	border:none;
+	
+}
+#project-detail h4 a {
+	text-decoration: none;
+	color: #FFF;
+}
+#project-detail #project-caption {
+	width: 1020px;
+	float: left;
+	padding-top: 10px;
+	padding-left: 140px;
+	color: #FFF;
+	font-size: 11px;
+}
+
+
+
+
+#download-resume h4 {
+	font-family: QuicksandBook;
+	background-color: #00a89c;
+	width: 260px;
+	font-weight: normal;
+	color: #FFF;
+	font-size: 18px;
+	padding-top: 8px;
+	padding-right: 20px;
+	padding-bottom: 8px;
+	padding-left: 20px;
+	left: 0px;
+}#download-resume h4 a {
+	color: #FFF;
+	text-decoration: none;
+}
+#resume #contact-info {
+	float: right;
+	text-align: right;
+	color: #333;
+	font-size: 18px;
+	line-height: 23px;
+	margin-top: 40px;
+	margin-right: 40px;
+}
+#resume {
+	font-family: 'CandaraRegular';
+	width: 1020px;
+	float: left;
+	background-color: #FFF;
+	padding-bottom: 30px;
+}
+#download-resume {
+	background-color: #FFF;
+}
+
+#resume #black-box {
+	background-color: #1A1A1A;
+	width: 370px;
+	text-align: right;
+	padding-top: 15px;
+	padding-right: 20px;
+	padding-bottom: 15px;
+	padding-left: 20px;
+	margin-bottom: 45px;
+}
+#resume #gray-box2  h1 {
+	font-family: 'CandaraBold';
+	font-size: 45px;
+	color: #00A89C;
+}
+#resume #gray-box2 #black-box h3 {
+	color: #00A89C;
+	font-size: 22px;
+	letter-spacing: 3px;
+}
+#resume p {
+	color: #333;
+	font-size: 18px;
+	line-height: 24px;
+	margin-left: 170px;
+}
+#resume p b {
+	font-family: 'CandaraBold';
+}
+#resume hr {
+	color: #999;
+	background-color: #999;
+	width: 628px;
+	padding: 0px;
+	margin-top: 0px;
+	margin-right: 0px;
+	margin-bottom: 0px;
+	margin-left: 120px;
+}
+
+
+
+
+#resume #gray-box {
+	background-color: #E9E9E9;
+	width: 720px;
+	padding-right: 30px;
+	padding-bottom: 20px;
+	padding-top: 20px;
+}
+
+#resume #white-box {
+	background-color: #fff;
+	width: 720px;
+	padding-right: 30px;
+	padding-bottom: 20px;
+	clear: both;
+	float: left;
+	padding-top: 20px;
+}
+
+#resume #gray-box2 {
+	background-color: #E9E9E9;
+	width: 720px;
+	padding-top: 50px;
+	margin-top: 30px;
+	padding-right: 30px;
+	padding-bottom: 40px;
+}
+#resume  h2 {
+	font-family: 'CandaraBold';
+	color: #00A89C;
+	font-size: 24px;
+	margin-left: 115px;
+	margin-bottom: 15px;
+}
+#resume ul  {
+	margin-left: 230px;
+	list-style-type: disc;
+	font-size: 18px;
+	line-height: 26px;
+	width: 700px;
+	margin-right: 200px;
+	color: #333;
+}
+#resume ul li {
+	width: 250px;
+	float: left;
+}
+#resume a {
+	font-family: 'CandaraBold';
+	color: #333;
+	text-decoration: none;
+}
+.smaller-text-websites {
+	font-size: 16px;
+}
+
+#projects-title {
+	background-color: #FFF;
+	padding-top: 150px;
+	padding-bottom: 80px;
+}
+#projects-title h1 {
+	font-family: QuicksandBook;
+	font-size: 54px;
+	font-weight: 400;
+	text-align: right;
+	margin-right: 40px;
+}
+#wrapper #projects-title h2 {
+	font-family: QuicksandBook;
+	font-weight: normal;
+	font-size: 28px;
+	margin-left: 50px;
+	margin-top: 40px;
+	line-height: 35px;
+}
+#projects-title h2 a {
+	color: #1A1A1A;
+	text-decoration: none;
+}
+
+#projects-title h2 a:hover {
+	color: #00a89c;
+	text-decoration: none;
+}

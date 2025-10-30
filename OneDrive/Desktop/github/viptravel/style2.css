@@ -1,0 +1,38 @@
+@charset "utf-8";
+/* CSS Document */
+
+
+
+body { background:  #FFFFFF; /* Old browsers */
+}
+.graytext1 {
+	font-family: Verdana, Geneva, sans-serif;
+	font-size: 13px;
+	color: #333333;
+	line-height: 14px;
+}
+.bluetext1 {
+	font-family: Verdana, Geneva, sans-serif;
+	font-size: 14px;
+	line-height: 16px;
+	color: #223D79;
+}
+.graytext2 {
+	font-family: Verdana, Geneva, sans-serif;
+	font-size: 11px;
+	color: #333333;
+	line-height: 16px;
+}
+.graytext3 {
+	font-family: Verdana, Geneva, sans-serif;
+	font-size: 16px;
+	color: #333333;
+	line-height: 20px;
+}
+.whitetext1 {
+	font-family: Verdana, Geneva, sans-serif;
+	font-size: 16px;
+	color: #FFFFFF;
+	line-height: 20px;
+	font-weight: bold;
+}

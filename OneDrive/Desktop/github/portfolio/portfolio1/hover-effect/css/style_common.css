@@ -1,0 +1,65 @@
+.view {
+   width: 204px;
+   height: 150px;
+    float: left;
+   border: 1px solid #00a89c;
+   overflow: hidden;
+   position: relative;
+   text-align: center;
+   -webkit-box-shadow: 1px 1px 2px #e6e6e6;
+   -moz-box-shadow: 1px 1px 2px #e6e6e6;
+   box-shadow: 1px 1px 2px #e6e6e6;
+   cursor: default;
+  
+}
+.view .mask,.view .content {
+   width: 204px;
+   height: 150px;
+   position: absolute;
+   overflow: hidden;
+   top: 0;
+   left: 0;
+}
+.view img {
+   display: block;
+   position: relative;
+}
+.view h2 {
+   text-transform: uppercase;
+   color: #fff;
+   text-align: center;
+   position: relative;
+   font-size: 17px;
+   padding: 10px;
+   background: rgba(26, 26, 26, 0.7);
+   margin: 20px 0 0 0;
+}
+.view p {
+   font-family: Georgia, serif;
+   font-style: italic;
+   font-size: 12px;
+   position: relative;
+   color: #fff;
+   padding: 10px 20px 20px;
+   text-align: center;
+}
+.view a.info {
+  font-family: 'QuicksandBold';
+	background-color: #FFF;
+	color: #00A89C;
+	width: 75px;
+	border-radius:25px;
+	-moz-border-radius:25px;
+	height: 25px;
+	border: none;
+	padding-top: 3px;
+	padding-right: 3px;
+	padding-bottom: 3px;
+	padding-left: 3px;
+	margin-top: 4px;
+}
+.view a.info:hover {
+   -webkit-box-shadow: 0 0 25px #00ddcd;
+   -moz-box-shadow: 0 0 25px #00ddcd;
+   box-shadow: 0 0 25px #00ddcd;
+}

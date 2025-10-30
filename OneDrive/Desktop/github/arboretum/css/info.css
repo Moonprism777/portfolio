@@ -1,0 +1,295 @@
+body {
+	background-image: url(../images/bg.jpg);
+	background-repeat: repeat-x;
+	margin: 0px;
+	scrollbar-face-color: #8B8476;
+scrollbar-highlight-color: #FFFFFF;
+scrollbar-3dlight-color: #999999;
+scrollbar-shadow-color: #333333;
+scrollbar-darkshadow-color: #000000;
+scrollbar-arrow-color: #CCCCCC;
+scrollbar-track-color: #8B8476;
+}
+header {
+	background-color: #FFF;
+	height: 36px;
+	width: 955px;
+	display: block;
+	margin-right: auto;
+	margin-left: auto;
+	position: relative;
+	padding-top: 150px;
+}
+nav {
+	background-color: #b6b0a4;
+	height: 30px;
+	width: 860px;
+	margin-right: auto;
+	margin-left: auto;
+	display: block;
+	position: relative;
+}
+.footerPadding {
+	padding: 6px;
+}
+.footerBox .footerPadding a  {
+	text-decoration: none;
+	font-family: Verdana, Geneva, sans-serif;
+	color: #000;
+	font-size: 13px;
+	text-align: left;
+}
+
+
+section {
+	background-color: #FFF;
+	display: block;
+	height: 520px;
+	width: 955px;
+	margin-right: auto;
+	margin-left: auto;
+	position: relative;
+padding-top: 2px;
+}
+.infoDiv {
+}
+
+footer {
+	background-color: #FFF;
+	display: block;
+	height: 40px;
+	width: 955px;
+	margin-right: auto;
+	margin-left: auto;
+	position: relative;
+}
+
+#apDiv1 {
+	position:absolute;
+	left:8px;
+	top:8px;
+	width:272px;
+	height:112px;
+	z-index:1;
+padding-top: 20px;
+}
+
+#apDiv2 {
+	position:absolute;
+	left:868px;
+	top:8px;
+	width:95px;
+	height:90px;
+	z-index:2;
+	background-color: none;
+}
+
+#apDiv3 {
+	position:absolute;
+	left:640px;
+	top:307px;
+	width:160px;
+	height:37px;
+	z-index:1;
+}
+#apDiv4 {
+	position:absolute;
+	left:723px;
+	top:86px;
+	width:192px;
+	height:27px;
+	z-index:3;
+padding-top: 15px;
+}
+#apDiv5 {
+	position:absolute;
+	left:-2px;
+	top:450px;
+	width:89px;
+	height:92px;
+	z-index:2;
+}
+
+.sliderDiv {
+	display: block;
+	float: left;
+	margin-left: 47px;
+	margin-top: 3px;
+}
+.welcomeDiv {
+	background-image: url(../images/welcome-background.jpg);
+	float: left;
+	height: 508px;
+	width: 556px;
+	margin-top: 10px;
+	margin-left: 48px;
+}
+.eventsDiv {
+	float: right;
+	margin-right: 47px;
+	margin-top: 10px;
+}
+.eventsImage {
+	background-image: url(../images/events-background.jpg);
+	height: 65px;
+	width: 286px;
+}
+.welcomePadding {
+	margin-top: 30px;
+	margin-right: 35px;
+	margin-bottom: 20px;
+	margin-left: 35px;
+}
+.welcomeText {
+	font-family: Verdana, Geneva, sans-serif;
+	font-size: 13px;
+	color: #FFF;
+	letter-spacing: 0.1em;
+	line-height: 17px;
+}
+.eventsText {
+	font-family: Verdana, Geneva, sans-serif;
+	font-size: 18px;
+	color: #FFF;
+}
+.accordianDiv {
+	height: 443px;
+	width: 286px;
+}
+.a1 {
+	background-color: #718961;
+	height: 20px;
+	width: 266px;
+	padding: 10px;
+	font-family: Verdana, Geneva, sans-serif;
+	font-size: 13px;
+	font-weight: bold;
+	color: #FFF;
+}
+
+.a2 {
+	background-color: #5E7250;
+	height: 20px;
+	width: 266px;
+	padding: 10px;
+	font-family: Verdana, Geneva, sans-serif;
+	font-size: 13px;
+	font-weight: bold;
+	color: #FFF;
+}
+
+.a3 {
+	background-color: #47603C;
+	height: 20px;
+	width: 266px;
+	padding: 10px;
+	font-family: Verdana, Geneva, sans-serif;
+	font-size: 13px;
+	font-weight: bold;
+	color: #FFF;
+}
+
+.a4 {
+	background-color: #5F7252;
+	height: 20px;
+	width: 266px;
+	padding: 10px;
+	font-family: Verdana, Geneva, sans-serif;
+	font-size: 13px;
+	font-weight: bold;
+	color: #FFF;
+}
+.eventsDiv .accordianDiv #accordion3 .set.set1 .content .aContent a {
+	color: #000;
+}
+
+
+.aContent {
+	background-color: #B6B0A4;
+	height: 243px;
+	width: 246px;
+	font-family: Verdana, Geneva, sans-serif;
+	font-size: 13px;
+	line-height: 20px;
+	letter-spacing: 0.1em;
+	padding: 20px;
+
+}
+
+.welcomeDiv .welcomePadding .welcomeText a {
+	color: #FFF;
+	font-weight: bold;
+}
+.welcomeDiv .welcomePadding .welcomeText a:hover {
+	color: #6FC;
+}
+.welcomeTitle {
+	font-family: Verdana, Geneva, sans-serif;
+	font-size: 28px;
+	color: #FFF;
+}
+.divTabs {
+	float: right;
+	height: 500px;
+	width: 863px;
+	margin-top: 10px;
+	margin-right: 45px;
+	margin-bottom: 10px;
+}
+.tabRight {
+	float: right;
+	width: 520px;
+}
+.divLeft {
+	float: left;
+	width: 240px;
+	font-family: Verdana, Geneva, sans-serif;
+	font-size: 14px;
+	line-height: 18px;
+	color: #413F38;
+}
+.tabText {
+	font-family: Verdana, Geneva, sans-serif;
+	font-size: 13px;
+	line-height: 22px;
+	letter-spacing: 0.1em;
+}
+.tabTitle {
+	font-family: Verdana, Geneva, sans-serif;
+	font-size: 18px;
+	line-height: 24px;
+}
+.footerBox {
+
+float: left;
+	color: #000;
+	background-color: #B6B0A4;
+	margin-top: 15px;
+	margin-right: auto;
+	margin-left: 48px;
+	height: 30px;
+	width: 860px;
+	display: block;
+	text-align: center;
+	font-family: Verdana, Geneva, sans-serif;
+	font-size: 13px;
+}
+.footerBox .footerPadding a:hover {
+	text-decoration: underline;
+}
+.infoDiv {
+	display: block;
+	float: left;
+	margin-left: 30px
+	height: 300px;
+	width: 570px;
+	margin-left: 55px;
+	margin-top: 10px;
+}
+.mapDiv {
+	float: right;
+	height: 434px;
+	width: 257px;
+	margin-top: 10px;
+	margin-right: 48px;
+}

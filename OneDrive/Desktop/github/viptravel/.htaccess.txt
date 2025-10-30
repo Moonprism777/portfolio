@@ -1,0 +1,7 @@
+AuthName "Restricted Area" 
+AuthType Basic 
+AuthUserFile http://www.viptravelpartners.com/xsecurex/.htpasswd 
+AuthGroupFile http://www.viptravelpartners.com/
+<Files test.html>
+require valid-user
+</Files>

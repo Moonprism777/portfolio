@@ -1,0 +1,133 @@
+@charset "utf-8";
+a:link {
+	font-family: "Palatino Linotype", "Book Antiqua", Palatino, serif;
+	font-size: 14px;
+	color: #000;
+	text-decoration: underline;
+}
+a:visited {
+	font-family: "Palatino Linotype", "Book Antiqua", Palatino, serif;
+	font-size: 14px;
+	color: #000;
+	text-decoration: underline;
+}
+a:hover {
+	font-family: "Palatino Linotype", "Book Antiqua", Palatino, serif;
+	font-size: 14px;
+	color: #999;
+}
+
+
+/* CSS Document */
+
+.brown-headline {
+	font-family: "Palatino Linotype", "Book Antiqua", Palatino, serif;
+	font-size: 19px;
+	color: #000;
+	letter-spacing: -1px;
+}
+/* CSS Document */
+
+.brown-headline-indent {
+	font-family: "Palatino Linotype", "Book Antiqua", Palatino, serif;
+	font-size: 19px;
+	color: #A98970;
+	letter-spacing: -1px;
+	padding-left: 20px;
+}
+/* CSS Document */
+
+.brown-headline-indent2 {
+	font-family: "Palatino Linotype", "Book Antiqua", Palatino, serif;
+	font-size: 19px;
+	color: #A98970;
+	letter-spacing: -1px;
+	padding-left: 35px;
+}
+.rodeo-headline {
+	font-family: "Palatino Linotype", "Book Antiqua", Palatino, serif;
+	font-size: 24px;
+	color: #000;
+	letter-spacing: -1px;
+	font-weight: bold;
+}
+
+.top-space {
+	margin-top: 7px;
+}
+.bio-text {
+	font-family: Georgia, "Times New Roman", Times, serif;
+	font-size: 16px;
+	color: #333;
+	line-height: 30px;
+	padding: 10px;
+}
+.info-text {
+	font-family: Georgia, "Times New Roman", Times, serif;
+	font-size: 12px;
+	color: #000;
+	line-height: 18px;
+}
+.info-text2 {
+	font-family: Georgia, "Times New Roman", Times, serif;
+	font-size: 12px;
+	color: #000;
+	line-height: 12px;
+}
+.bio-text-3 {
+	font-family: Georgia, "Times New Roman", Times, serif;
+	font-size: 16px;
+	color: #333;
+	line-height: 19px;
+	padding: 10px;
+}
+.bio-text-3-indent {
+	font-family: Georgia, "Times New Roman", Times, serif;
+	font-size: 16px;
+	color: #333;
+	line-height: 22px;
+	padding-left: 20px;
+}
+.bio-text-3b {
+	font-family: Georgia, "Times New Roman", Times, serif;
+	font-size: 15px;
+	color: #333;
+	line-height: 22px;
+}
+
+.bio-text-2 {
+	font-family: Georgia, "Times New Roman", Times, serif;
+	font-size: 14px;
+	color: #000;
+	line-height: 22px;
+	padding: 10px;
+
+
+
+
+
+
+
+
+	margin-left: 20
+.px;
+	margin-left: 15px;
+	font-weight: normal;
+}
+
+
+.hide-twitter-pannel {
+	font-family: Georgia, "Times New Roman", Times, serif;
+	font-size: 11px;
+	color: #000;
+	line-height: 18px;
+	text-decoration: none;
+}
+.left-margin {
+	margin-left: 50px;
+}
+.table-border {
+	border: medium double #A8886F;
+}
+.newsletter {
+}

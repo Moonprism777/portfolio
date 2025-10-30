@@ -1,0 +1,167 @@
+@charset "utf-8";
+/* CSS Document */
+
+#bg {
+        position:fixed;
+        top:-50%;
+        left:-50%;
+        width:200%;
+        height:200%;
+		z-index: -100
+		
+}
+		
+#bg img {
+        position:absolute;
+        top:0;
+        left:0;
+        right:0;
+        bottom:0;
+        margin:auto;
+        min-width:50%;
+        min-height:50%;
+		z-index: -100
+}
+#MenuBar1 .MenuBarSubmenuVisible a { 
+background-image:none;
+background-color: #b45801; 
+ 	text-align: left;
+} 
+
+#MenuBar1 .MenuBarSubmenuVisible a:hover {
+	background-image:none;
+	background-color: #ad3501;
+ 	text-align: left;
+}
+
+.page-wrap { z-index: 2;  }		
+
+.graytext1 {
+	font-family: Verdana, Geneva, sans-serif;
+	font-size: 13px;
+	color: #000000;
+	line-height: 14px;
+}
+.bluetext1 {
+	font-family: Verdana, Geneva, sans-serif;
+	font-size: 13px;
+	color: #003333;
+	line-height: 14px;
+}
+.redtext1 {
+	font-family: Verdana, Geneva, sans-serif;
+	font-size: 13px;
+	color: #FF0000;
+	line-height: 14px;
+}
+.graytext2 {
+	font-family: Verdana, Geneva, sans-serif;
+	font-size: 11px;
+	color: #000000;
+	line-height: 13px;
+}
+.redtext2 {
+	font-family: Verdana, Geneva, sans-serif;
+	font-size: 11px;
+	color: #FF0000;
+	line-height: 13px;
+}
+.graytext3 {
+	font-family: Verdana, Geneva, sans-serif;
+	font-size: 16px;
+	color: #000000;
+	line-height: 20px;
+}
+.graytext3b {
+	font-family: Verdana, Geneva, sans-serif;
+	font-size: 20px;
+	color: #3E595B;
+	line-height: 25px;
+}
+.graytext4 {
+	font-family: Verdana, Geneva, sans-serif;
+	font-size: 8px;
+	color: #000000;
+	line-height: 12px;
+}
+.graytext5 {
+	font-family: Verdana, Geneva, sans-serif;
+	font-size: 14px;
+	color: #3E595B;
+	line-height: 18px;
+}
+.whitetext1 {
+	font-family: Verdana, Geneva, sans-serif;
+	font-size: 16px;
+	color: #FFFFFF;
+	line-height: 20px;
+	font-weight: bold;
+}
+
+
+.set{border-bottom:1px solid #000}
+
+.Example_E {
+	position:relative;
+	background: url("images/bg3.jpg") no-repeat;
+	z-index: 2;
+	-moz-box-shadow: 0 0 20px #888;
+	-webkit-box-shadow: 0 0 20px #888;
+	box-shadow: 0 0 20px #888;
+
+}
+a:link {
+	color: #099;
+	text-decoration: none;
+	font-size: 12px;
+}
+a:visited {
+	color: #066;
+	text-decoration: none;
+}
+
+a:hover {
+	color: #0CC;
+	text-decoration: underline;
+	font-size: 12px;
+}
+.table1 {
+	border: 1px solid #666;
+}
+.title-text {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 16px;
+	font-weight: bold;
+	color: #344949;
+	text-shadow: 1px 1px 0px #eee, 2px 2px 0px #707070;
+	line-height: 20px;
+}
+.title-text2 {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 26px;
+	font-weight: bold;
+	color: #344949;
+	text-shadow: 2px 2px 0px #eee, 3px 3px 0px #707070;
+	line-height: 15px;
+}
+.glow-text {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 50px;
+	font-weight: bold;
+	color: #FFFFFF;
+	text-shadow: 0 0 1px #fff, 0 0 3px #fff, 0 0 6px #fff, 0 0 7px #6cb6a4, 0 0 8px #6cb6a4, 0 0 10px #6cb6a4, 0 0 15px #6cb6a4, 0 0 20px #6cb6a4;
+}
+.glow-text3 {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 45px;
+	font-weight: bold;
+	color: #FFFFFF;
+	text-shadow: 0 0 1px #fff, 0 0 3px #fff, 0 0 6px #fff, 0 0 7px #6cb6a4, 0 0 8px #6cb6a4, 0 0 10px #6cb6a4, 0 0 15px #6cb6a4, 0 0 20px #6cb6a4;
+}
+.glow-text2 {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 30px;
+	font-weight: bold;
+	color: #FFFFFF;
+	text-shadow: 0 0 1px #fff, 0 0 2px #fff, 0 0 3px #fff, 0 0 4px #6cb6a4, 0 0 5px #6cb6a4, 0 0 6px #6cb6a4, 0 0 7px #6cb6a4, 0 0 8px #6cb6a4;
+}
