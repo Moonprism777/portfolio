@@ -40,24 +40,7 @@ body {
 
 </script>
 
-<script type="text/javascript">
 
-var mygallery=new fadeSlideShow({
-	wrapperid: "fadeshow1", //ID of blank DIV on page to house Slideshow
-	dimensions: [560, 335], //width/height of gallery in pixels. Should reflect dimensions of largest image
-	imagearray: [
-		["http://michaelnavala.com/shuffle/1.jpg"],
-		["http://michaelnavala.com/shuffle/2.jpg"],
-		["http://michaelnavala.com/shuffle/3.jpg"]
-		 //<--no trailing comma after very last image element!
-	],
-	displaymode: {type:'auto', pause:5000, cycles:0, wraparound:false},
-	persist: false, //remember last viewed slide and recall within same session?
-	fadeduration: 500, //transition duration (milliseconds)
-	descreveal: "ondemand",
-	togglerid: ""
-})
-</SCRIPT>
 
 <script type="text/javascript">
 function MM_swapImgRestore() { //v3.0
@@ -116,15 +99,16 @@ function MM_swapImage() { //v3.0
 	height:230px;
 	z-index:2;
 }
-#fadeshow1 {
-	z-index:1;
+
+.myimage {
+	float:right;
 }
 </style>
 <meta name="Keywords" content="Michael, Mike, Nava, Real Estate, Representation, West Hollywood, California, LGBT Friendly, Rodeo, Agent, Homes, Houses, Condos, Los Angeles, Southern California, For Sale" />
 <meta name="Description" content="Dedicated to bringing you the most innovative tools available to get your home sold in Los Angeles County." />
 </head>
 
-<body onload="MM_preloadImages('images/nav/meet-down.jpg','images/nav/rodeo-down.jpg','images/nav/testimonials-down.jpg','images/nav/info-down.jpg','images/nav/contact-down.jpg','images/nav/home-down.gif','images/nav/why-down.jpg','images/nav/why-down2.jpg','images/nav/recent-sales-down.jpg','images/nav/properties2-down2.jpg')">
+<body onload="MM_preloadImages('images/nav/meet-down.jpg','images/nav/rodeo-down.jpg','images/nav/testimonials-down.jpg','images/nav/info-down.jpg','images/nav/contact-down.jpg','images/nav/home-down.gif','images/nav/why-down.jpg','images/nav/why-down2.jpg','images/nav/recent-sales-down.jpg','images/nav/properties2-down2.jpg','images/featured-listing2014-DOWN1.jpg','images/featured-listing2014-DOWN2.jpg')">
 <div id="apDiv4"><form id="form1" name="form1" method="post" action="feedback.php">
   <table width="120" border="0" cellpadding="10" cellspacing="0" class="table-border">
     <tr>
@@ -176,15 +160,19 @@ function MM_swapImage() { //v3.0
         <td align="center" valign="middle" class="brown-headline">&nbsp;</td>
       </tr>
       <tr>
-        <td align="right" valign="middle"><table width="750" border="0" align="center">
+        <td align="right" valign="middle"><table width="795" border="0" align="center">
           <tr>
             <td width="27%" align="left"><img src="images/mikenava.jpg" width="144" height="324" align="middle" /></td>
-            <td width="73%" align="right"><div id="fadeshow1"></div></td>
+            <td width="73%" align="right"><a href="featured-listing-2.html" onmouseout="MM_swapImgRestore()" onmouseover="MM_swapImage('Featured-Listing2','','images/featured-listing2014-DOWN2.jpg',1)"><img src="images/featured-listing2014-UP2.jpg" alt="Featured-Listings2" width="280" height="335" class="myimage" id="Featured-Listing2" /></a>
+            <a href="featured-listing-1.html" onmouseout="MM_swapImgRestore()" onmouseover="MM_swapImage('Featured-Listing-1','','images/featured-listing2014-DOWN1.jpg',1)"><img src="images/featured-listing2014-UP1.jpg" alt="Featured-Listing1" width="280" height="335" class="myimage" id="Featured-Listing-1" /></a>
+            </td>
           </tr>
         </table></td>
       </tr>
       <tr>
-        <td align="center" valign="middle"><table width="100%" border="0">
+        <td align="center" valign="middle">
+        <br />
+        <table width="100%" border="0">
           <tr>
             <td>&nbsp;</td>
             <td>&nbsp;</td>
